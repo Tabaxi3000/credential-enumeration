@@ -1,0 +1,10 @@
+# .gitignore
+
+docs/
+bin/
+nimcache/
+credenum
+*.exe
+*.out
+tests/docker/planted/
+learn/
